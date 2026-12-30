@@ -1,53 +1,54 @@
 # ShopLite | Manual QA Test Design
 
-## 1. Project Overview
+## Project Overview
 
-ShopLite is a manual QA test design project completed as part of the Quales Academy QA Capstone.
+ShopLite is a manual QA test design capstone project focused on analysing software requirements and developing structured test cases for an e-commerce platform.
 
-The project involved analysing the Software Requirements Specification (SRS), identifying testable scenarios and designing **598 manual test cases** for an e-commerce application.
+The project involved reviewing the Software Requirements Specification (SRS), identifying testable scenarios, evaluating validation rules and business logic, and documenting expected outcomes across key customer workflows.
 
-The objective was to translate functional requirements into structured, traceable test documentation covering positive, negative, validation and boundary scenarios.
+A total of **598 test cases were designed across seven functional worksheets**, covering positive, negative, boundary and exception scenarios, with requirement-level traceability.
 
-## 2. Project Scope
+## Project Scope
 
-The test design covers:
+This project was limited to requirements analysis and manual test case design. Test execution was outside the defined scope of the capstone.
+
+The test design covers the following functional areas:
 
 - User registration and authentication
 - Product listing and product details
 - Shopping cart
-- Checkout
-- Pricing and promotions
-- Order placement and management
-- Customer account management
+- Pricing, discounts and promotions
+- Checkout and order placement
+- Order management
+- Account management
 - Navigation and session management
 
-This project focuses on requirements analysis and test design only. Application execution was not required for this section of the capstone.
+## Test Design Approach
 
-## 3. Test Design Approach
+The following approach was used throughout the project:
 
-The test cases were designed through:
+- Reviewed the SRS to identify functional requirements and acceptance criteria.
+- Broke down requirements into testable scenarios.
+- Identified positive, negative, boundary and exception scenarios.
+- Analysed input validation rules, business logic and customer workflows.
+- Applied appropriate test design techniques.
+- Documented preconditions, test data, test steps and expected results.
+- Mapped test cases to their corresponding requirement IDs to ensure traceability.
 
-- Analysis of functional requirements and acceptance criteria.
-- Identification of positive, negative and edge scenarios.
-- Evaluation of input validation and business rules.
-- Selection of appropriate test design techniques.
-- Definition of preconditions, test data and expected results.
-- Mapping test cases to requirement IDs for traceability.
-
-### Test Design Techniques
+## Test Design Techniques
 
 | Technique | Application |
 |---|---|
-| Equivalence Partitioning | Valid and invalid input conditions |
-| Boundary Value Analysis | Input limits and pricing thresholds |
-| Decision Table Testing | Coupon and promotional rules |
+| Equivalence Partitioning | Valid and invalid input combinations |
+| Boundary Value Analysis | Input limits and pricing conditions |
+| Decision Table Testing | Discounts, promotions and conditional business rules |
 | State Transition Testing | Order and session behaviour |
-| Use Case Testing | Customer workflows |
-| Error Guessing | Unexpected inputs and user actions |
+| Use Case Testing | End-to-end customer workflows |
+| Error Guessing | Unexpected inputs and potential failure scenarios |
 
-## 4. Test Coverage Summary
+## Test Coverage
 
-| Worksheet | Test Cases |
+| Test Case Worksheet | Test Cases |
 |---|---:|
 | Signup | 90 |
 | Login | 51 |
@@ -58,60 +59,59 @@ The test cases were designed through:
 | Session Management | 39 |
 | **Total** | **598** |
 
-### Key Areas Covered
+## Key Scenarios Covered
 
-- Required field and input validation
-- Authentication and access control scenarios
-- Coupon eligibility and discount rules
-- Product and cart behaviour
-- Checkout calculations
+- Mandatory and optional field validation
+- Valid and invalid authentication attempts
+- Product selection and cart behaviour
+- Coupon and discount validation
+- Checkout and order placement conditions
 - Order cancellation and status transitions
-- Profile and password management
-- Navigation and session expiration
-- Protected page access
+- Profile updates and password management
+- Logout, session handling and protected page access
 
-A supporting worksheet documents the checkout calculation rules for discounts, tax, shipping and grand totals.
+## Checkout Calculation Reference
 
-## 5. Test Documentation
+A separate supporting worksheet was included to document checkout calculation rules and provide a reference for designing pricing-related test cases.
 
-The complete workbook contains seven test case worksheets and one supporting checkout calculation worksheet.
+This covers:
 
-Each test case documents:
+- Discount calculations
+- Subtotal calculations
+- Tax calculations
+- Shipping charges
+- Free shipping conditions
+- Grand total calculations
 
-- Test Case ID
-- Module
-- Requirement ID
-- Test Scenario/Description
-- Scenario Type
-- Testing Technique
-- Precondition
-- Test Data
-- Test Steps
-- Expected Result
+## Test Documentation
 
-### Test Case Document
+The complete test documentation is available here:
 
-[View the ShopLite Manual Test Cases](./test-documentation/ShopLite-Test-Cases.xlsx)
+[ShopLite Manual Test Cases](./test-documentation/ShopLite-Test-Cases.xlsx)
 
-**Execution status:** Not executed — test design only.
+Each test case is structured to provide clear requirements traceability, preconditions, test data, execution steps and expected results.
 
-## 6. Tools Used
+## Tools Used
 
-- Microsoft Excel
-- Software Requirements Specification (SRS)
-- Git
-- GitHub
-- Markdown
+- Microsoft Excel — Test case documentation
+- Software Requirements Specification (SRS) — Requirements analysis
+- Git — Version control
+- GitHub — Project documentation and portfolio
+- Markdown — README documentation
 
-## 7. Project Structure
+## Repository Structure
 
-```text id="a7h1d2"
+```text
 shoplite-manual-test-design/
-├── test-documentation/
-│   └── ShopLite-Test-Cases.xlsx
-└── README.md
+│
+├── README.md
+│
+└── test-documentation/
+    └── ShopLite-Test-Cases.xlsx
 ```
 
----
+## Project Status
 
-*Completed as part of the Quales Academy QA Capstone.*
+**Completed — Test Design Phase**
+
+The test cases were developed based on the documented requirements. Test execution and defect reporting were not required within the defined project scope.
